@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .nav {
+        display: flex;
+        flex-direction: column;
+        }
+        .nav-item {
+        padding: 10px;
+        }
+        @media (min-width: 768px) {
+        .nav {
+        flex-direction: row;
+        justify-content: space-around;
+        }
+        .nav-item {
+        padding: 15px 20px;
+        }
+    }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+    <a href="#" class="nav-item">Inicio</a>
+    <a href="#" class="nav-item">Nosotro</a>
+    <a href="#" class="nav-item">Servicios</a>
+    <a href="#" class="nav-item">Contactos</a>
+    </nav>
+    <h1>DISEÑO RESPONSIVE CON CSS EJERCICIO 2</h1>
+    </body>
+</html>

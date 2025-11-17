@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;}
+        body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        padding: 20px;}
+        .contenedor {
+        max-width: 1200px;
+        margin: 0 auto;
+        }
+        header, footer {
+        background-color: #333;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        margin-bottom: 20px;
+        }
+        .main-contenido {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-bottom: 20px;
+        }
+        .column {
+        flex: 1;
+        background-color: #f4f4f4;
+        padding: 20px;
+        border-radius: 5px;
+        }
+        @media (max-width: 768px) {
+        .main-contenido {
+            flex-direction: column;
+            }
+        }
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            header, footer {
+                padding: 15px;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <header class="header">
+            <h1>Layout Responsive</hi>
+        </header>
+        <main class="main-contenido">
+            <div class="column">
+                <h2>Columna 1</h2>
+                <p>Contenido de la primera columna.</p>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Enim, numquam dolor doloremque ab explicabo magni, voluptatem libero nobis perferendis, sapiente obcaecati odit aut saepe. Natus ad corrupti adipisci modi ipsalm </p>
+            </div>
+            <div class="column">
+                <h2>Columna 2</h2>
+                <p>Contenido de la segunda columna.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Numquam similique repellendus iusto reprehenderit. Possimus quas veritatis, commodi ut ad voluptatem molestias voluptate architecto iusto expedita totam earum maxime laudantium dolorem.</p>
+            </div>
+            <div class="column">
+                <h2>Columna 3</h2>
+                <p>Contenido de la tercera columna.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita numquam porro, exercitationem sit doloremque saepe labore voluptate libero voluptas inventore iusto id laboriosam molestias dolorum enim vitae. Eos, labore quaerat?</p>
+            </div>
+        </main>
+        <footer class="footer">
+            <p>Footer c 2023</p>
+        </footer>
+    </div>
+</body>
+</html>
